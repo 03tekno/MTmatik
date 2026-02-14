@@ -26,7 +26,7 @@ class ModernCalc(QWidget):
         self.apply_theme("🌌 Gece Yarısı", animate=False)
 
     def initUI(self):
-        self.setWindowTitle('GlassCalc Pro')
+        self.setWindowTitle('MTmatik Hesap Makinesi')
         self.setFixedSize(720, 680)
         
         # Ana Konteynır (Arka Plan için)
